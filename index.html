@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pablo Figueiredo 1840 · Deputado Federal por Minas</title>
+<meta name="description" content="Pablo Figueiredo, 1840, candidato a deputado federal por Minas Gerais pela REDE Sustentabilidade. Clima, direitos e ciência.">
+<!-- rascunho de demonstração, fora do Google até o conteúdo oficial entrar. TIRAR esta linha quando virar site de campanha -->
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   PALETA — extraída do print da campanha
+   ============================================================ */
+:root{
+  --laranja:#E9A23C;
+  --laranja-cl:#F5C165;
+  --laranja-es:#C67C18;
+  --azul:#1B5FAB;
+  --azul-es:#123B71;
+  --marinho:#0A2246;
+  --creme:#FDF4E6;
+  --verde:#17A05E;
+  --tinta:#14203A;
+  --branco:#fff;
+  --disp:'Montserrat',system-ui,sans-serif;
+  --sans:'Manrope',system-ui,sans-serif;
+  --max:1220px;
+  --grao:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--creme);color:var(--tinta);font-family:var(--sans);
+  font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+section{scroll-margin-top:78px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 26px}
+
+/* ---------- tipos ---------- */
+.tit{
+  font-family:var(--disp);font-weight:900;line-height:.92;letter-spacing:-.035em;
+  font-size:clamp(2.6rem,6.6vw,5.2rem);text-transform:uppercase;
+}
+.tit em{font-style:normal;color:var(--azul)}
+.lead{font-size:clamp(1.05rem,1.6vw,1.28rem);line-height:1.55;font-weight:500}
+
+/* ---------- balão de fala (assinatura da campanha) ---------- */
+.balao{
+  position:relative;display:inline-block;background:var(--branco);color:var(--azul-es);
+  font-weight:700;font-size:.86rem;letter-spacing:.01em;
+  padding:11px 20px 12px;border-radius:16px;
+}
+.balao::after{
+  content:"";position:absolute;left:26px;bottom:-11px;width:22px;height:14px;
+  background:inherit;clip-path:polygon(0 0,100% 0,18% 100%);
+}
+.balao.azul{background:var(--azul);color:#fff}
+.balao.solto{position:absolute;z-index:4;transform:rotate(-4deg)}
+
+/* ---------- botões ---------- */
+.btn{
+  display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:700;
+  font-size:1rem;padding:16px 26px;border-radius:999px;border:2px solid transparent;
+  text-decoration:none;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  white-space:nowrap;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-azul{background:var(--azul);color:#fff;box-shadow:0 10px 26px rgba(10,34,70,.28)}
+.btn-azul:hover{background:var(--azul-es);box-shadow:0 16px 34px rgba(10,34,70,.34)}
+.btn-branco{background:var(--branco);color:var(--azul-es);box-shadow:0 10px 26px rgba(10,34,70,.16)}
+.btn-linha{border-color:currentColor;color:var(--branco)}
+.btn-linha:hover{background:var(--branco);color:var(--azul-es)}
+.btn-laranja{background:var(--laranja);color:var(--tinta);box-shadow:0 10px 26px rgba(198,124,24,.35)}
+
+/* ---------- tiles do número ---------- */
+.tiles{display:inline-flex;gap:7px}
+.tiles span{
+  display:grid;place-items:center;width:38px;height:38px;border-radius:9px;
+  background:var(--azul);color:#fff;font-family:var(--disp);font-weight:800;font-size:1.28rem;
+  line-height:1;padding-top:2px;
+}
+.tiles.g span{width:64px;height:64px;border-radius:14px;font-size:2.2rem}
+.tiles.gg span{width:clamp(64px,17vw,88px);height:clamp(64px,17vw,88px);border-radius:18px;
+  font-size:clamp(2.2rem,6vw,3.1rem);box-shadow:0 14px 34px rgba(0,0,0,.28)}
+.tiles.claro span{background:var(--branco);color:var(--azul)}
+
+/* ============================================================
+   NAV
+   ============================================================ */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:60;
+  background:rgba(233,162,60,0);transition:background .3s,box-shadow .3s;
+}
+.nav.solida{background:var(--marinho);box-shadow:0 6px 30px rgba(10,34,70,.3)}
+.nav .in{
+  max-width:var(--max);margin:0 auto;padding:14px 26px;
+  display:flex;align-items:center;gap:24px;
+}
+.nav-marca{display:flex;align-items:center;gap:11px;text-decoration:none;font-family:var(--disp);
+  font-weight:900;color:#fff;letter-spacing:-.02em;font-size:1.05rem;text-transform:uppercase}
+.nav-marca .tiles span{width:26px;height:26px;border-radius:7px;font-size:.9rem;background:#fff;color:var(--azul)}
+.nav-links{display:flex;gap:26px;margin-left:auto;align-items:center}
+.nav-links a{
+  text-decoration:none;color:#fff;font-weight:600;font-size:.95rem;opacity:.9;
+  padding:4px 0;border-bottom:2px solid transparent;transition:border-color .2s,opacity .2s;
+}
+.nav-links a:hover{opacity:1;border-color:#fff}
+.nav-links .btn{padding:11px 20px;font-size:.92rem}
+@media(max-width:900px){.nav-links a:not(.btn){display:none}}
+@media(max-width:620px){.nav-links .btn{display:none}}
+
+/* ============================================================
+   CAPA
+   ============================================================ */
+.capa{
+  position:relative;min-height:100svh;display:flex;align-items:center;
+  padding:120px 0 70px;overflow:hidden;
+  background:
+    radial-gradient(120% 90% at 78% 12%, #F7C86E 0%, rgba(247,200,110,0) 55%),
+    radial-gradient(100% 80% at 8% 88%, #D98D22 0%, rgba(217,141,34,0) 60%),
+    linear-gradient(165deg,#EBA842 0%,#E39A31 52%,#D9891F 100%);
+}
+.capa::after{
+  content:"";position:absolute;inset:0;background-image:var(--grao);
+  opacity:.055;pointer-events:none;mix-blend-mode:normal;
+}
+#rede-capa{position:absolute;inset:0;z-index:1;width:100%;height:100%;pointer-events:none}
+.capa .wrap{position:relative;z-index:3}
+.capa-grid{display:grid;grid-template-columns:1.34fr .66fr;gap:36px;align-items:center}
+
+.selo-rede{
+  display:inline-flex;align-items:center;gap:10px;background:rgba(10,34,70,.14);
+  border:1.5px solid rgba(255,255,255,.5);color:#fff;border-radius:999px;
+  padding:7px 15px 7px 8px;font-weight:700;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;
+}
+.selo-rede b{
+  display:grid;place-items:center;width:26px;height:26px;border-radius:8px;
+  background:var(--verde);font-family:var(--disp);font-size:.85rem;
+}
+.cargo{
+  margin:20px 0 6px;font-family:var(--disp);font-weight:800;color:var(--azul-es);
+  font-size:clamp(.95rem,1.9vw,1.35rem);letter-spacing:.34em;text-transform:uppercase;
+}
+.marca{
+  display:grid;grid-template-columns:auto auto;column-gap:clamp(10px,1.4vw,22px);
+  align-items:center;width:max-content;max-width:100%;
+}
+.marca .n1,.marca .n2{
+  grid-column:1;font-family:var(--disp);font-weight:900;text-transform:uppercase;
+  line-height:.82;letter-spacing:-.045em;
+}
+.marca .n1{grid-row:1;font-size:clamp(3.4rem,8vw,6.5rem);color:#fff;text-shadow:0 6px 26px rgba(120,68,0,.22)}
+.marca .n2{grid-row:2;font-size:clamp(2rem,5.1vw,4.05rem);color:var(--azul);margin-top:.08em}
+.marca .num{
+  grid-column:2;grid-row:1/3;align-self:end;padding-bottom:.02em;
+  font-family:var(--disp);font-weight:900;font-size:clamp(3.2rem,8.6vw,7rem);
+  line-height:.8;color:#fff;letter-spacing:-.045em;text-shadow:0 6px 26px rgba(120,68,0,.22);
+}
+.slogan{
+  margin:30px 0 0;font-family:var(--disp);font-weight:800;color:var(--tinta);
+  font-size:clamp(1.35rem,2.8vw,2.15rem);line-height:1.08;letter-spacing:-.025em;max-width:15ch;
+}
+.slogan b{color:#fff;font-weight:900}
+.capa .lead{margin-top:16px;max-width:46ch;color:#4A3306}
+.acoes{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+.conta{
+  margin-top:26px;display:flex;align-items:center;gap:12px;color:#5B3D07;font-weight:700;font-size:.95rem;
+}
+.conta i{width:9px;height:9px;border-radius:50%;background:var(--azul);flex:none;
+  animation:pisca 2.4s ease-in-out infinite}
+@keyframes pisca{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.72)}}
+.conta b{font-family:var(--disp);font-weight:900;font-size:1.35rem;color:var(--azul-es)}
+
+/* medalhão da foto */
+.medalha{position:relative;justify-self:center;width:min(100%,360px);aspect-ratio:1}
+.medalha .anel{
+  position:absolute;inset:0;border-radius:50%;
+  background:conic-gradient(from 200deg,var(--azul),#fff 28%,var(--laranja-cl) 48%,var(--azul) 74%,#fff 100%);
+  padding:7px;
+}
+.medalha .foto{
+  width:100%;height:100%;border-radius:50%;overflow:hidden;position:relative;
+  background:linear-gradient(168deg,#2E6DB8 0%,#0E3266 100%);
+  display:flex;align-items:flex-end;justify-content:center;
+}
+.medalha .foto svg{width:76%;height:auto;opacity:.13}
+.medalha .aviso{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);max-width:76%;text-align:center;
+  color:rgba(255,255,255,.9);font-size:.74rem;font-weight:700;line-height:1.4;letter-spacing:.01em;
+  background:rgba(6,24,50,.5);border:1px solid rgba(255,255,255,.24);padding:9px 15px;border-radius:12px;
+}
+.medalha .selo-badge{position:absolute;left:-8%;top:9%;z-index:5;animation:flutua 6s ease-in-out infinite}
+.medalha .selo-badge .balao{padding:10px 15px;font-size:.8rem;display:flex;flex-direction:column;align-items:center;gap:7px;
+  box-shadow:0 14px 34px rgba(90,52,0,.26)}
+@keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}
+
+/* balões decorativos da capa */
+.deco{position:absolute;inset:0;z-index:2;pointer-events:none;contain:layout paint}
+.deco svg{position:absolute;opacity:.42}
+.deco .b1{right:2%;top:17%;width:112px;animation:flutua 9s ease-in-out infinite}
+.deco .b2{right:6%;bottom:9%;width:78px;animation:flutua 11s ease-in-out infinite 1.5s}
+.deco .b3{left:2%;bottom:6%;width:62px;opacity:.3;animation:flutua 8s ease-in-out infinite .8s}
+
+@media(max-width:980px){
+  .capa-grid{grid-template-columns:1fr;gap:44px}
+  .medalha{order:-1;width:min(76%,300px)}
+  .slogan{max-width:none}
+  .deco .b2{display:none}
+}
+
+/* ============================================================
+   QUEM É
+   ============================================================ */
+.quem{padding:110px 0 100px;position:relative;background:var(--creme)}
+.quem-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.retrato{position:relative}
+.retrato .moldura{
+  border-radius:26px;overflow:hidden;aspect-ratio:4/5;
+  background:linear-gradient(160deg,#2560A8,#0C2A55);
+  display:flex;align-items:flex-end;justify-content:center;
+}
+.retrato svg{width:88%;opacity:.12}
+.retrato .aviso{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);max-width:78%;
+  text-align:center;color:rgba(255,255,255,.9);font-size:.78rem;font-weight:700;line-height:1.45;
+  background:rgba(6,24,50,.5);border:1px solid rgba(255,255,255,.24);padding:9px 15px;border-radius:12px}
+.retrato .balao{position:absolute;right:-16px;top:24px;transform:rotate(3deg);z-index:3;
+  box-shadow:0 12px 30px rgba(10,34,70,.22)}
+.quem h2{margin-bottom:22px}
+.quem p{margin-bottom:18px;font-size:1.09rem;color:#33405A}
+.fatos{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;margin-top:34px;
+  background:rgba(20,32,58,.12);border-radius:18px;overflow:hidden}
+.fatos div{background:var(--creme);padding:22px 20px}
+.fatos strong{display:block;font-family:var(--disp);font-weight:800;font-size:1.02rem;
+  letter-spacing:-.01em;line-height:1.2;color:var(--azul-es)}
+.fatos span{font-size:.88rem;color:#6B7590;font-weight:600}
+@media(max-width:860px){.quem-grid{grid-template-columns:1fr;gap:38px}.retrato{max-width:340px}}
+
+/* ============================================================
+   PROPOSTAS
+   ============================================================ */
+.props{padding:104px 0 110px;background:var(--branco);position:relative}
+.props-topo{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:16px;flex-wrap:wrap}
+.props-topo .tit{flex:1 1 440px}
+.props-lado{flex:0 1 310px}
+.nota{
+  display:inline-flex;align-items:center;gap:9px;border:1.5px dashed rgba(27,95,171,.45);
+  color:#5C6A85;border-radius:12px;padding:8px 14px;font-size:.8rem;font-weight:600;max-width:34ch;line-height:1.35;
+}
+.nota b{color:var(--azul);font-weight:800}
+.props-lado{display:flex;flex-direction:column;align-items:flex-start;gap:22px;padding-bottom:8px}
+.girado{transform:rotate(-3deg)}
+.lista{margin-top:44px;border-top:1px solid rgba(20,32,58,.14);position:relative}
+.item{border-bottom:1px solid rgba(20,32,58,.14);position:relative}
+.item::before{
+  content:"";position:absolute;left:-16px;top:0;bottom:0;width:4px;border-radius:4px;
+  background:var(--laranja);transform:scaleY(0);transform-origin:top;transition:transform .35s cubic-bezier(.4,0,.2,1);
+}
+.item.aberto::before{transform:scaleY(1)}
+.item button{
+  width:100%;background:none;border:0;cursor:pointer;font-family:inherit;text-align:left;
+  display:grid;grid-template-columns:auto 1fr auto;gap:26px;align-items:center;
+  padding:28px 4px;color:var(--tinta);transition:padding .25s;
+}
+.item .idx{font-family:var(--disp);font-weight:900;font-size:1.5rem;color:rgba(20,32,58,.22);
+  transition:color .25s;letter-spacing:-.02em;min-width:44px}
+.item h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;letter-spacing:-.03em;
+  font-size:clamp(1.35rem,3.1vw,2.3rem);line-height:1.02;transition:color .25s}
+.item .eixo{display:block;font-family:var(--sans);font-weight:700;font-size:.76rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--laranja-es);margin-bottom:9px}
+.item .mais{width:38px;height:38px;border-radius:50%;border:2px solid rgba(20,32,58,.2);
+  display:grid;place-items:center;flex:none;transition:transform .3s,background .25s,border-color .25s}
+.item .mais::before,.item .mais::after{content:"";position:absolute;background:currentColor;border-radius:2px}
+.item .mais span{position:relative;width:14px;height:14px;display:block}
+.item .mais span::before,.item .mais span::after{content:"";position:absolute;background:var(--tinta);border-radius:2px;transition:transform .3s,background .25s}
+.item .mais span::before{left:0;top:6px;width:14px;height:2px}
+.item .mais span::after{left:6px;top:0;width:2px;height:14px}
+.item .corpo{display:grid;grid-template-rows:0fr;transition:grid-template-rows .38s cubic-bezier(.4,0,.2,1)}
+.item .corpo>div{overflow:hidden}
+.item .corpo p{padding:0 4px 32px 74px;max-width:74ch;color:#3B4763;font-size:1.05rem}
+.item.aberto button{padding-bottom:16px}
+.item.aberto .idx{color:var(--laranja)}
+.item.aberto h3{color:var(--azul)}
+.item.aberto .mais{background:var(--azul);border-color:var(--azul);transform:rotate(180deg)}
+.item.aberto .mais span::before,.item.aberto .mais span::after{background:#fff}
+.item.aberto .mais span::after{transform:scaleY(0)}
+.item.aberto .corpo{grid-template-rows:1fr}
+.item:hover .idx{color:var(--laranja)}
+@media(max-width:700px){
+  .item button{gap:14px;grid-template-columns:auto 1fr auto;padding:22px 2px}
+  .item .idx{font-size:1.1rem;min-width:30px}
+  .item .corpo p{padding-left:46px;font-size:1rem}
+}
+
+/* ============================================================
+   URNA
+   ============================================================ */
+.voto{
+  position:relative;padding:110px 0 116px;background:var(--marinho);color:#fff;overflow:hidden;
+}
+#rede-voto{position:absolute;inset:0;z-index:1;width:100%;height:100%;pointer-events:none;opacity:.7}
+.voto .wrap{position:relative;z-index:3}
+.voto-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.voto h2{color:#fff}
+.voto h2 em{color:var(--laranja)}
+.voto p{color:rgba(255,255,255,.78);margin-top:20px;max-width:40ch;font-size:1.08rem}
+.voto .tiles{margin-top:30px}
+.dica{margin-top:28px;display:flex;gap:12px;align-items:flex-start;color:rgba(255,255,255,.62);font-size:.92rem}
+.dica b{color:#fff}
+
+.urna{
+  background:linear-gradient(170deg,#DDE2E8,#B9C2CC);border-radius:22px;padding:16px;
+  box-shadow:0 30px 70px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.7);
+  max-width:470px;width:100%;justify-self:end;
+}
+.tela{
+  background:#F4F5F0;border-radius:10px;padding:18px 18px 14px;color:#0d0d0d;
+  font-family:var(--sans);box-shadow:inset 0 2px 8px rgba(0,0,0,.22);min-height:236px;
+  display:flex;flex-direction:column;
+}
+.tela .t-topo{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4a4a4a}
+.tela .t-cargo{font-family:var(--disp);font-weight:800;font-size:1.18rem;letter-spacing:-.01em;
+  border-bottom:2px solid #111;padding-bottom:8px;margin-bottom:12px;text-transform:uppercase}
+.t-num{display:flex;align-items:center;gap:12px}
+.t-num span{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.digitos{display:flex;gap:7px}
+.digitos i{
+  width:34px;height:42px;border:2px solid #111;border-radius:3px;display:grid;place-items:center;
+  font-family:var(--disp);font-weight:800;font-size:1.5rem;font-style:normal;background:#fff;
+}
+.digitos i.cheio{background:#111;color:#fff}
+.t-corpo{position:relative;flex:1;min-height:104px;margin-top:14px}
+.t-vazio{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;
+  color:#8d8d87;font-size:.8rem;font-weight:600;transition:opacity .2s}
+.t-vazio.some{opacity:0}
+.ficha{display:grid;grid-template-columns:1fr auto;gap:12px;position:absolute;inset:0;
+  opacity:0;transform:translateY(6px);transition:opacity .22s,transform .22s}
+.ficha.mostra{opacity:1;transform:none}
+.ficha dl{font-size:.82rem;line-height:1.45}
+.ficha dt{font-weight:700;color:#555;text-transform:uppercase;font-size:.68rem;letter-spacing:.06em;margin-top:7px}
+.ficha dd{font-weight:700;font-size:.96rem}
+.ficha .mini{width:74px;height:92px;border:2px solid #111;background:linear-gradient(160deg,#1B5FAB,#0C2A55);
+  display:grid;place-items:end center;overflow:hidden}
+.ficha .mini svg{width:88%;opacity:.55}
+.t-rodape{border-top:1px solid #bbb;margin-top:12px;padding-top:9px;font-size:.66rem;line-height:1.45;color:#333}
+.t-rodape b{font-weight:800}
+.t-nulo{margin-top:auto;margin-bottom:auto;text-align:center;font-family:var(--disp);font-weight:900;
+  font-size:2.4rem;letter-spacing:.02em}
+.t-fim{margin:auto;text-align:center}
+.t-fim strong{display:block;font-family:var(--disp);font-weight:900;font-size:3.6rem;letter-spacing:.04em;line-height:1}
+.t-fim span{font-size:.88rem;font-weight:600;color:#333}
+
+.teclado{display:grid;grid-template-columns:1fr auto;gap:14px;margin-top:16px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.nums button{
+  aspect-ratio:1.5;border:0;border-radius:8px;background:linear-gradient(180deg,#3a3f46,#22262b);
+  color:#fff;font-family:var(--disp);font-weight:800;font-size:1.24rem;cursor:pointer;
+  box-shadow:0 3px 0 #14171a,inset 0 1px 0 rgba(255,255,255,.16);transition:transform .07s,box-shadow .07s;
+}
+.nums button:active,.nums button.press{transform:translateY(3px);box-shadow:0 0 0 #14171a,inset 0 1px 0 rgba(255,255,255,.1)}
+.nums .zero{grid-column:2}
+.acao{display:flex;flex-direction:column;gap:8px;justify-content:flex-end}
+.acao button{
+  border:0;border-radius:8px;padding:10px 12px;min-width:104px;cursor:pointer;font-family:var(--sans);
+  font-weight:800;font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;color:#111;
+  box-shadow:0 3px 0 rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.4);transition:transform .07s,box-shadow .07s;
+}
+.acao button:active,.acao button.press{transform:translateY(3px);box-shadow:0 0 0 rgba(0,0,0,.3)}
+.acao .k-branco{background:#F2F2F2}
+.acao .k-corrige{background:#F0A02A}
+.acao .k-confirma{background:#25B45E;color:#06331a}
+.urna.treme{animation:treme .32s}
+@keyframes treme{25%{transform:translateX(-7px)}50%{transform:translateX(7px)}75%{transform:translateX(-4px)}}
+.som{display:flex;align-items:center;gap:8px;margin:12px 0 0 auto;width:max-content;
+  color:rgba(255,255,255,.55);font-size:.8rem;
+  background:none;border:0;cursor:pointer;font-family:inherit;font-weight:600}
+.som:hover{color:#fff}
+.pos-voto{margin-top:22px;opacity:0;max-height:0;overflow:hidden;transition:opacity .35s,max-height .45s}
+.pos-voto.mostra{opacity:1;max-height:220px}
+@media(max-width:940px){
+  .voto-grid{grid-template-columns:1fr;gap:44px}
+  .urna{justify-self:center;max-width:430px}
+}
+
+/* ============================================================
+   ESCUTA
+   ============================================================ */
+.escuta{padding:104px 0;background:var(--laranja);position:relative;overflow:hidden}
+.escuta::after{content:"";position:absolute;inset:0;background-image:var(--grao);opacity:.055;pointer-events:none}
+.escuta .wrap{position:relative;z-index:3;max-width:820px;text-align:center}
+.escuta h2{color:#fff;text-shadow:0 4px 20px rgba(120,68,0,.2);font-size:clamp(2.1rem,5.4vw,4.4rem)}
+.escuta h2 em{color:var(--azul-es)}
+.escuta p{margin:18px auto 0;max-width:48ch;color:#573A05;font-weight:600;font-size:1.06rem}
+.caixa-balao{
+  position:relative;background:#fff;border-radius:26px;padding:8px;margin-top:38px;
+  box-shadow:0 24px 60px rgba(120,68,0,.26);text-align:left;
+}
+.caixa-balao::after{
+  content:"";position:absolute;left:52px;bottom:-19px;width:38px;height:22px;background:#fff;
+  clip-path:polygon(0 0,100% 0,14% 100%);
+}
+.caixa-balao textarea{
+  width:100%;border:0;resize:vertical;min-height:112px;padding:18px 20px 6px;font-family:inherit;
+  font-size:1.05rem;color:var(--tinta);background:none;line-height:1.5;
+}
+.caixa-balao textarea:focus{outline:0}
+.caixa-balao .rod{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:6px 12px 10px 20px;flex-wrap:wrap}
+.caixa-balao .rod small{color:#7A849B;font-weight:600;font-size:.82rem}
+.tags{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:44px}
+.tags button{
+  background:rgba(255,255,255,.5);border:1.5px solid rgba(255,255,255,.85);color:#42300A;
+  border-radius:999px;padding:9px 17px;font-family:inherit;font-weight:700;font-size:.88rem;cursor:pointer;
+  transition:background .2s,transform .16s,color .2s;
+}
+.tags button:hover{background:#fff;color:var(--azul-es);transform:translateY(-2px)}
+
+/* ============================================================
+   PARTICIPAR
+   ============================================================ */
+.junta{padding:104px 0 96px;background:var(--creme)}
+.junta-topo{max-width:26ch;margin-bottom:52px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:rgba(20,32,58,.14);
+  border-radius:22px;overflow:hidden}
+.col{background:var(--creme);padding:38px 30px 34px;display:flex;flex-direction:column;
+  transition:background .25s}
+.col:hover{background:#fff}
+.col .n{font-family:var(--disp);font-weight:900;font-size:.9rem;color:var(--laranja-es);letter-spacing:.18em}
+.col h3{font-family:var(--disp);font-weight:800;font-size:1.55rem;letter-spacing:-.03em;margin:14px 0 12px;
+  line-height:1.05;text-transform:uppercase}
+.col p{color:#4A5670;font-size:1rem;margin-bottom:26px}
+.col a,.col button{margin-top:auto;align-self:flex-start}
+@media(max-width:860px){.cols{grid-template-columns:1fr}}
+
+/* ============================================================
+   RODAPÉ
+   ============================================================ */
+footer{background:var(--marinho);color:#fff;padding:66px 0 30px}
+.rod-top{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;align-items:flex-start}
+.rod-marca{font-family:var(--disp);font-weight:900;font-size:2rem;letter-spacing:-.03em;text-transform:uppercase;line-height:1}
+.rod-marca span{color:var(--laranja)}
+.rod-links{display:flex;gap:44px;flex-wrap:wrap}
+.rod-links div{display:flex;flex-direction:column;gap:11px}
+.rod-links b{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--laranja);font-weight:800}
+.rod-links a{color:rgba(255,255,255,.8);text-decoration:none;font-weight:600;font-size:.95rem}
+.rod-links a:hover{color:#fff}
+.legal{margin-top:52px;padding-top:22px;border-top:1px solid rgba(255,255,255,.16);
+  color:rgba(255,255,255,.5);font-size:.78rem;line-height:1.6;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* barra fixa mobile */
+.barra{
+  position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--marinho);
+  display:none;align-items:center;justify-content:space-between;gap:12px;padding:11px 16px;
+  box-shadow:0 -8px 26px rgba(0,0,0,.28);transform:translateY(110%);transition:transform .3s;
+}
+.barra.mostra{transform:none}
+.barra .btn{padding:12px 18px;font-size:.9rem}
+.barra .tiles span{width:32px;height:32px;font-size:1.05rem}
+@media(max-width:760px){.barra{display:flex}body{padding-bottom:66px}}
+
+/* reveal */
+.rev{opacity:0;transform:translateY(20px)}
+.rev.on{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rev{opacity:1;transform:none}
+  .medalha .selo-badge,.medalha .tiles-baixo,.deco svg,.conta i{animation:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ======================= NAV ======================= -->
+<nav class="nav" id="nav">
+  <div class="in">
+    <a href="#topo" class="nav-marca">
+      Pablo
+      <span class="tiles"><span>1</span><span>8</span><span>4</span><span>0</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#quem">Quem é</a>
+      <a href="#propostas">Propostas</a>
+      <a href="#voto">Como votar</a>
+      <a href="#junta">Participar</a>
+      <a class="btn btn-laranja" href="#" data-zap="Oi Pablo, vim pelo site e quero falar com a campanha">Falar com a campanha</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ======================= CAPA ======================= -->
+<header class="capa" id="topo">
+  <canvas id="rede-capa"></canvas>
+
+  <div class="deco" aria-hidden="true">
+    <svg class="b1" viewBox="0 0 120 96" fill="none" stroke="#fff" stroke-width="3.4">
+      <path d="M14 6h92a8 8 0 0 1 8 8v50a8 8 0 0 1-8 8H50L26 90V72H14a8 8 0 0 1-8-8V14a8 8 0 0 1 8-8Z" stroke-linejoin="round"/>
+    </svg>
+    <svg class="b2" viewBox="0 0 120 96" fill="none" stroke="#fff" stroke-width="4">
+      <path d="M14 6h92a8 8 0 0 1 8 8v50a8 8 0 0 1-8 8H50L26 90V72H14a8 8 0 0 1-8-8V14a8 8 0 0 1 8-8Z" stroke-linejoin="round"/>
+    </svg>
+    <svg class="b3" viewBox="0 0 120 96" fill="none" stroke="#fff" stroke-width="5">
+      <path d="M14 6h92a8 8 0 0 1 8 8v50a8 8 0 0 1-8 8H50L26 90V72H14a8 8 0 0 1-8-8V14a8 8 0 0 1 8-8Z" stroke-linejoin="round"/>
+    </svg>
+  </div>
+
+  <div class="wrap">
+    <div class="capa-grid">
+      <div>
+        <span class="selo-rede rev"><b>18</b> Rede Sustentabilidade</span>
+
+        <p class="cargo rev">Deputado Federal</p>
+
+        <div class="marca rev">
+          <span class="n1">Pablo</span>
+          <span class="n2">Figueiredo</span>
+          <span class="num">1840</span>
+        </div>
+
+        <h1 class="slogan rev">Minas fala alto. <b>Brasília precisa escutar.</b></h1>
+
+        <p class="lead rev">Bacharel em Direito pela UFMG e cientista social pela PUC Minas.
+        Candidatura pela REDE Sustentabilidade com clima, direitos e ciência no centro do mandato.</p>
+
+        <div class="acoes rev">
+          <a class="btn btn-azul" href="#propostas">Ver as propostas</a>
+          <a class="btn btn-branco" href="#" data-zap="Oi Pablo, vim pelo site e quero ajudar na campanha">Quero ajudar</a>
+        </div>
+
+        <p class="conta rev"><i></i> faltam <b id="dias">49</b> dias pro dia 4 de outubro</p>
+      </div>
+
+      <!-- MEDALHÃO: entra a foto oficial recortada -->
+      <div class="medalha rev">
+        <div class="anel">
+          <div class="foto">
+            <svg viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><circle cx="50" cy="30" r="19"/><path d="M50 55c-19 0-34 13-37 30h74c-3-17-18-30-37-30Z"/></svg>
+            <p class="aviso">espaço reservado pra foto oficial em PNG</p>
+          </div>
+        </div>
+        <div class="selo-badge">
+          <span class="balao">
+            <span class="tiles"><span>1</span><span>8</span><span>4</span><span>0</span></span>
+            Pablo é Federal
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ======================= QUEM É ======================= -->
+<section class="quem" id="quem">
+  <div class="wrap quem-grid">
+    <div class="retrato rev">
+      <div class="moldura">
+        <svg viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><circle cx="50" cy="30" r="19"/><path d="M50 55c-19 0-34 13-37 30h74c-3-17-18-30-37-30Z"/></svg>
+      </div>
+      <p class="aviso">foto de campanha entra aqui</p>
+      <span class="balao azul">a conversa começa aqui</span>
+    </div>
+
+    <div>
+      <h2 class="tit rev">Quem é o <em>Pablo</em></h2>
+      <p class="rev">Bacharel em Direito pela UFMG e cientista social pela PUC Minas, Pablo passou os últimos anos
+      estudando o que trava a vida de quem mora aqui, do transporte que não chega ao rio que não volta.
+      É de Belo Horizonte e é candidato a deputado federal pela REDE Sustentabilidade.</p>
+      <p class="rev">A candidatura nasceu de conversa, e conversa boa escuta primeiro e devolve trabalho depois.
+      Por isso o mandato começa com uma pergunta simples, o que Minas quer que chegue em Brasília.</p>
+      <span class="nota rev"><b>rascunho</b> texto base de demonstração, entra a trajetória real quando ele mandar</span>
+
+      <div class="fatos rev">
+        <div><strong>Direito</strong><span>UFMG</span></div>
+        <div><strong>Ciências Sociais</strong><span>PUC Minas</span></div>
+        <div><strong>Belo Horizonte</strong><span>onde tudo começou</span></div>
+        <div><strong>REDE Sustentabilidade</strong><span>partido 18</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PROPOSTAS ======================= -->
+<section class="props" id="propostas">
+  <div class="wrap">
+    <div class="props-topo">
+      <h2 class="tit rev">O que eu quero<br>levar pra <em>Câmara</em></h2>
+      <div class="props-lado rev">
+        <span class="balao azul girado">seis frentes de trabalho</span>
+        <span class="nota"><b>rascunho</b> as seis propostas abaixo são ilustrativas, trocamos pelas oficiais em uma rodada</span>
+      </div>
+    </div>
+
+    <div class="lista" id="lista">
+      <div class="item rev">
+        <button aria-expanded="false">
+          <span class="idx">01</span>
+          <h3><span class="eixo">Clima e água</span>Minas depois da lama</h3>
+          <span class="mais"><span></span></span>
+        </button>
+        <div class="corpo"><div><p>Fiscalização independente de barragem com dado aberto e auditoria de fora do setor,
+        plano de recuperação das bacias que a mineração destruiu e reparação que chegue em quem perdeu casa, roça e rio.
+        Minério sai do estado, o passivo fica. Isso precisa mudar na lei, não no discurso.</p></div></div>
+      </div>
+
+      <div class="item rev">
+        <button aria-expanded="false">
+          <span class="idx">02</span>
+          <h3><span class="eixo">Transição justa</span>Emprego verde de verdade</h3>
+          <span class="mais"><span></span></span>
+        </button>
+        <div class="corpo"><div><p>Energia solar em escola, posto de saúde e prédio público, com linha de crédito pra quem quiser
+        colocar no telhado de casa. Cada cidade que hoje vive de uma cava só precisa de um plano de transição com formação
+        técnica e emprego no lugar, senão a conta da mudança cai sempre no mesmo trabalhador.</p></div></div>
+      </div>
+
+      <div class="item rev">
+        <button aria-expanded="false">
+          <span class="idx">03</span>
+          <h3><span class="eixo">Direitos</span>Igualdade sem pedir licença</h3>
+          <span class="mais"><span></span></span>
+        </button>
+        <div class="corpo"><div><p>Defesa integral das políticas de enfrentamento ao racismo, à violência contra a mulher e à
+        LGBTfobia, com orçamento carimbado pra não morrer no contingenciamento. Direito conquistado que depende de boa vontade
+        de governo vira favor, e favor a gente já teve demais.</p></div></div>
+      </div>
+
+      <div class="item rev">
+        <button aria-expanded="false">
+          <span class="idx">04</span>
+          <h3><span class="eixo">Ciência e educação</span>Universidade pública de pé</h3>
+          <span class="mais"><span></span></span>
+        </button>
+        <div class="corpo"><div><p>Recomposição do orçamento das federais e dos institutos mineiros, bolsa de permanência que
+        acompanhe o custo real de estudar longe de casa e financiamento estável de pesquisa. Minas forma gente boa e exporta
+        cérebro barato porque não segura ninguém aqui.</p></div></div>
+      </div>
+
+      <div class="item rev">
+        <button aria-expanded="false">
+          <span class="idx">05</span>
+          <h3><span class="eixo">Cidade</span>Transporte que funciona</h3>
+          <span class="mais"><span></span></span>
+        </button>
+        <div class="corpo"><div><p>Ônibus e metrô tratados como serviço essencial, com regra federal de financiamento pra tarifa
+        parar de subir toda virada de ano. Junto vem arborização, saneamento e calçada, que é o básico que decide se a cidade
+        aguenta o próximo verão de 40 graus.</p></div></div>
+      </div>
+
+      <div class="item rev">
+        <button aria-expanded="false">
+          <span class="idx">06</span>
+          <h3><span class="eixo">Transparência</span>Mandato com a porta aberta</h3>
+          <span class="mais"><span></span></span>
+        </button>
+        <div class="corpo"><div><p>Agenda pública publicada toda semana, gasto de gabinete aberto em planilha que qualquer um baixa
+        e prestação de contas em vídeo a cada seis meses. Quem financia a campanha e quem entra na sala de reunião tem que ser
+        informação de domínio público.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= URNA ======================= -->
+<section class="voto" id="voto">
+  <canvas id="rede-voto"></canvas>
+  <div class="wrap voto-grid">
+    <div>
+      <h2 class="tit rev">Na hora de<br>votar, <em>digita</em></h2>
+      <div class="tiles gg rev"><span>1</span><span>8</span><span>4</span><span>0</span></div>
+      <p class="rev">Deputado federal é o primeiro voto que a urna pede. Antes do estadual, antes do senador,
+      antes de tudo. Treina aqui do lado, digita 1840 e aperta o verde.</p>
+      <p class="dica rev"><b>Dica de quem já esqueceu.</b> Salva o número no contato do celular como
+      "Pablo 1840" que na hora H você acha.</p>
+    </div>
+
+    <div>
+      <div class="urna rev" id="urna">
+        <div class="tela" id="tela">
+          <div class="t-topo">Seu voto para</div>
+          <div class="t-cargo">Deputado Federal</div>
+
+          <div class="t-num">
+            <span>Número</span>
+            <div class="digitos" id="digitos"><i></i><i></i><i></i><i></i></div>
+          </div>
+
+          <div class="t-corpo">
+            <p class="t-vazio" id="t-vazio">digite os quatro números do candidato</p>
+            <div class="ficha" id="ficha">
+              <dl>
+                <dt>Nome</dt><dd id="f-nome">PABLO FIGUEIREDO</dd>
+                <dt>Partido</dt><dd id="f-part">REDE SUSTENTABILIDADE</dd>
+              </dl>
+              <div class="mini">
+                <svg viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><circle cx="50" cy="30" r="19"/><path d="M50 55c-19 0-34 13-37 30h74c-3-17-18-30-37-30Z"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="t-rodape" id="t-rod">
+            Aperte a tecla <b>VERDE</b> para confirmar o voto.<br>
+            Aperte a tecla <b>LARANJA</b> para corrigir.
+          </div>
+        </div>
+
+        <div class="teclado">
+          <div class="nums" id="nums">
+            <button data-d="1">1</button><button data-d="2">2</button><button data-d="3">3</button>
+            <button data-d="4">4</button><button data-d="5">5</button><button data-d="6">6</button>
+            <button data-d="7">7</button><button data-d="8">8</button><button data-d="9">9</button>
+            <button data-d="0" class="zero">0</button>
+          </div>
+          <div class="acao">
+            <button class="k-branco" id="k-branco">Branco</button>
+            <button class="k-corrige" id="k-corrige">Corrige</button>
+            <button class="k-confirma" id="k-confirma">Confirma</button>
+          </div>
+        </div>
+      </div>
+
+      <button class="som" id="som" aria-pressed="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z"/><path id="onda" d="M16.5 8.5a5 5 0 0 1 0 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+        <span id="som-txt">som ligado</span>
+      </button>
+
+      <div class="pos-voto" id="pos-voto">
+        <p style="color:rgba(255,255,255,.8);margin-bottom:16px">Foi assim que vai ser no dia 4 de outubro. Agora manda pra alguém que ainda não decidiu.</p>
+        <a class="btn btn-laranja" id="compartilhar" href="#" target="_blank" rel="noopener">Compartilhar no WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ESCUTA ======================= -->
+<section class="escuta" id="escuta">
+  <div class="wrap">
+    <h2 class="tit rev">Qual pauta você quer<br>que chegue em <em>Brasília</em></h2>
+    <p class="rev">Escreve aí do jeito que você falaria pra um amigo. Vai direto pro WhatsApp da campanha e
+    entra na lista de pautas que a gente lê toda semana.</p>
+
+    <div class="caixa-balao rev">
+      <textarea id="pauta" placeholder="O que precisa mudar no seu bairro, na sua cidade, no seu trabalho"></textarea>
+      <div class="rod">
+        <small>a gente responde, mesmo que demore</small>
+        <button class="btn btn-azul" id="enviar-pauta">Mandar pro Pablo</button>
+      </div>
+    </div>
+
+    <div class="tags rev">
+      <button data-t="Transporte público na minha cidade">Transporte</button>
+      <button data-t="Água e barragem na minha região">Água e barragem</button>
+      <button data-t="Educação pública">Educação</button>
+      <button data-t="Saúde">Saúde</button>
+      <button data-t="Trabalho e renda">Trabalho e renda</button>
+      <button data-t="Direitos e igualdade">Direitos</button>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PARTICIPAR ======================= -->
+<section class="junta" id="junta">
+  <div class="wrap">
+    <h2 class="tit junta-topo rev">Campanha boa se faz <em>junto</em></h2>
+
+    <div class="cols">
+      <div class="col rev">
+        <span class="n">01</span>
+        <h3>Entrar no grupo</h3>
+        <p>É onde sai a agenda antes de todo mundo, a arte pra postar e o combinado de cada semana.</p>
+        <!-- TROCAR pelo link do grupo -->
+        <a class="btn btn-azul" href="#" data-grupo>Entrar no grupo</a>
+      </div>
+      <div class="col rev">
+        <span class="n">02</span>
+        <h3>Virar voluntário</h3>
+        <p>Panfletagem, carro de som, conversa com vizinho, edição de vídeo. Tem lugar pra quem tem uma hora e pra quem tem o dia.</p>
+        <a class="btn btn-azul" href="#" data-zap="Oi, quero ser voluntário na campanha do Pablo 1840">Quero ajudar</a>
+      </div>
+      <div class="col rev">
+        <span class="n">03</span>
+        <h3>Doar qualquer valor</h3>
+        <p>Campanha limpa se financia com muita gente doando pouco. Cada real entra na prestação de contas.</p>
+        <!-- TROCAR pelo link oficial de financiamento coletivo -->
+        <a class="btn btn-azul" href="#" data-doar>Doar pra campanha</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= RODAPÉ ======================= -->
+<footer>
+  <div class="wrap">
+    <div class="rod-top">
+      <div>
+        <p class="rod-marca">Pablo Figueiredo<br><span>1840</span></p>
+        <div class="tiles claro" style="margin-top:18px"><span>1</span><span>8</span><span>4</span><span>0</span></div>
+      </div>
+      <div class="rod-links">
+        <div>
+          <b>O site</b>
+          <a href="#quem">Quem é</a>
+          <a href="#propostas">Propostas</a>
+          <a href="#voto">Como votar</a>
+          <a href="#junta">Participar</a>
+        </div>
+        <div>
+          <b>Redes</b>
+          <a href="https://instagram.com/pablofigueiredobh" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://threads.net/@pablofigueiredobh" target="_blank" rel="noopener">Threads</a>
+          <a href="#" data-zap="Oi Pablo, vim pelo site">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- TROCAR pelos dados oficiais da campanha antes de publicar -->
+    <div class="legal">
+      <span>Propaganda eleitoral. REDE Sustentabilidade 18. CNPJ de campanha a preencher.</span>
+      <span>Conteúdo de responsabilidade da candidatura.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="barra" id="barra">
+  <span class="tiles"><span>1</span><span>8</span><span>4</span><span>0</span></span>
+  <a class="btn btn-laranja" href="#" data-zap="Oi Pablo, vim pelo site">Falar com a campanha</a>
+</div>
+
+<script>
+/* ============================================================
+   CONFIGURAÇÃO — trocar antes de publicar
+   ============================================================ */
+const ZAP    = '5531900000000';                 // WhatsApp real da campanha
+const GRUPO  = '';                              // link do grupo de WhatsApp
+const DOAR   = '';                              // link do financiamento coletivo
+const ELEICAO = new Date('2026-10-04T08:00:00-03:00');
+
+/* --- links de WhatsApp --- */
+document.querySelectorAll('[data-zap]').forEach(a=>{
+  a.href = 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(a.dataset.zap||'Oi Pablo');
+  a.target='_blank'; a.rel='noopener';
+});
+document.querySelectorAll('[data-grupo]').forEach(a=>{
+  a.href = GRUPO || 'https://wa.me/'+ZAP+'?text='+encodeURIComponent('Oi, quero entrar no grupo da campanha');
+  a.target='_blank'; a.rel='noopener';
+});
+document.querySelectorAll('[data-doar]').forEach(a=>{
+  a.href = DOAR || 'https://wa.me/'+ZAP+'?text='+encodeURIComponent('Oi, quero doar pra campanha, como faço');
+  a.target='_blank'; a.rel='noopener';
+});
+
+/* --- contagem regressiva --- */
+(function(){
+  const el = document.getElementById('dias');
+  const d = Math.max(0, Math.ceil((ELEICAO - new Date())/86400000));
+  el.textContent = d;
+})();
+
+/* ============================================================
+   FUNDO ANIMADO — rede de pontos e balões
+   independente de scroll e de cursor, 30fps, dorme fora da tela
+   ============================================================ */
+function redeViva(canvas, cfg){
+  const ctx = canvas.getContext('2d');
+  const o = Object.assign({n:26, dist:170, ponto:'rgba(255,255,255,.9)', linha:'255,255,255',
+                           alfa:.32, vel:.16, baloes:3, raio:2.4}, cfg);
+  let w=0,h=0,dpr=1,ns=[],raf=0,ult=0,naTela=true,ativo=true;
+  const parado = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function medir(){
+    const r = canvas.getBoundingClientRect();
+    dpr = Math.min(window.devicePixelRatio||1, 1.5);
+    w = Math.max(1, r.width); h = Math.max(1, r.height);
+    canvas.width = Math.round(w*dpr); canvas.height = Math.round(h*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  function montar(){
+    const n = Math.round(Math.max(11, Math.min(o.n, w/40)));
+    ns = [];
+    for(let i=0;i<n;i++){
+      ns.push({
+        x:Math.random()*w, y:Math.random()*h,
+        vx:(Math.random()-.5)*o.vel, vy:(Math.random()-.5)*o.vel,
+        r:o.raio*(.6+Math.random()*.9),
+        b: i < o.baloes,
+        f: Math.random()*Math.PI*2
+      });
+    }
+  }
+  function balao(x,y,s){
+    const bw=26*s, bh=17*s, r=5*s;
+    ctx.beginPath();
+    ctx.moveTo(x-bw/2+r, y-bh/2);
+    ctx.lineTo(x+bw/2-r, y-bh/2); ctx.quadraticCurveTo(x+bw/2, y-bh/2, x+bw/2, y-bh/2+r);
+    ctx.lineTo(x+bw/2, y+bh/2-r); ctx.quadraticCurveTo(x+bw/2, y+bh/2, x+bw/2-r, y+bh/2);
+    ctx.lineTo(x-bw/2+r+7*s, y+bh/2);
+    ctx.lineTo(x-bw/2+2*s, y+bh/2+7*s);
+    ctx.lineTo(x-bw/2+3*s, y+bh/2);
+    ctx.quadraticCurveTo(x-bw/2, y+bh/2, x-bw/2, y+bh/2-r);
+    ctx.lineTo(x-bw/2, y-bh/2+r); ctx.quadraticCurveTo(x-bw/2, y-bh/2, x-bw/2+r, y-bh/2);
+    ctx.closePath(); ctx.stroke();
+  }
+  function pinta(t){
+    ctx.clearRect(0,0,w,h);
+    // linhas
+    ctx.lineWidth = 1;
+    for(let i=0;i<ns.length;i++){
+      for(let j=i+1;j<ns.length;j++){
+        const dx=ns[i].x-ns[j].x, dy=ns[i].y-ns[j].y, d=Math.hypot(dx,dy);
+        if(d<o.dist){
+          ctx.strokeStyle = 'rgba('+o.linha+','+(o.alfa*(1-d/o.dist)).toFixed(3)+')';
+          ctx.beginPath(); ctx.moveTo(ns[i].x,ns[i].y); ctx.lineTo(ns[j].x,ns[j].y); ctx.stroke();
+        }
+      }
+    }
+    // nós
+    for(const p of ns){
+      if(p.b){
+        ctx.strokeStyle = 'rgba('+o.linha+',.5)';
+        ctx.lineWidth = 1.6;
+        balao(p.x, p.y, 1 + .18*Math.sin(t/900 + p.f));
+      }else{
+        ctx.fillStyle = o.ponto;
+        ctx.globalAlpha = .55 + .45*Math.sin(t/1400 + p.f)*.5;
+        ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,6.284); ctx.fill();
+        ctx.globalAlpha = 1;
+      }
+    }
+  }
+  function anda(){
+    for(const p of ns){
+      p.x += p.vx; p.y += p.vy;
+      if(p.x < -30) p.x = w+30; if(p.x > w+30) p.x = -30;
+      if(p.y < -30) p.y = h+30; if(p.y > h+30) p.y = -30;
+    }
+  }
+  function laco(t){
+    raf = requestAnimationFrame(laco);
+    if(t-ult < 33) return;          // trava em 30fps
+    ult = t;
+    anda(); pinta(t);
+  }
+  function liga(){ if(!raf && naTela && ativo && !parado) raf = requestAnimationFrame(laco); }
+  function desliga(){ if(raf){ cancelAnimationFrame(raf); raf=0; } }
+
+  medir(); montar(); pinta(0);
+  if(!parado){
+    new IntersectionObserver(es=>{ naTela = es[0].isIntersecting; naTela ? liga() : desliga(); },
+      {threshold:0}).observe(canvas);
+    document.addEventListener('visibilitychange', ()=>{ ativo = !document.hidden; ativo ? liga() : desliga(); });
+    liga();
+  }
+  let tm; addEventListener('resize', ()=>{ clearTimeout(tm); tm = setTimeout(()=>{ medir(); montar(); pinta(performance.now()); }, 220); });
+}
+redeViva(document.getElementById('rede-capa'), {n:28, dist:180, alfa:.34, baloes:4});
+redeViva(document.getElementById('rede-voto'), {n:22, dist:200, ponto:'rgba(233,162,60,.9)',
+         linha:'233,162,60', alfa:.26, baloes:3, vel:.12});
+
+/* ============================================================
+   REVEAL
+   ============================================================ */
+(function(){
+  const io = new IntersectionObserver((es,ob)=>{
+    es.forEach(e=>{
+      if(e.isIntersecting){
+        const alvos = [...e.target.parentElement.querySelectorAll('.rev')];
+        e.target.style.transitionDelay = Math.min(alvos.indexOf(e.target),6)*70 + 'ms';
+        e.target.classList.add('on'); ob.unobserve(e.target);
+      }
+    });
+  },{threshold:.12, rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+})();
+
+/* ============================================================
+   NAV + BARRA
+   ============================================================ */
+(function(){
+  const nav = document.getElementById('nav'), barra = document.getElementById('barra');
+  let tick = false;
+  function checa(){
+    const passou = scrollY > innerHeight * .78;
+    nav.classList.toggle('solida', passou);
+    barra.classList.toggle('mostra', passou);
+    tick = false;
+  }
+  addEventListener('scroll', ()=>{ if(!tick){ tick = true; requestAnimationFrame(checa); } }, {passive:true});
+  checa();
+})();
+
+/* ============================================================
+   PROPOSTAS
+   ============================================================ */
+document.querySelectorAll('.item button').forEach(b=>{
+  b.addEventListener('click', ()=>{
+    const it = b.parentElement, aberto = it.classList.contains('aberto');
+    document.querySelectorAll('.item.aberto').forEach(o=>{
+      o.classList.remove('aberto'); o.querySelector('button').setAttribute('aria-expanded','false');
+    });
+    if(!aberto){ it.classList.add('aberto'); b.setAttribute('aria-expanded','true'); }
+  });
+});
+
+/* ============================================================
+   URNA ELETRÔNICA (simulação)
+   ============================================================ */
+(function(){
+  const NUMERO='1840', NOME='PABLO FIGUEIREDO', PARTIDO='REDE SUSTENTABILIDADE';
+  const urna=document.getElementById('urna'), tela=document.getElementById('tela');
+  const digitos=[...document.getElementById('digitos').children];
+  const ficha=document.getElementById('ficha'), rod=document.getElementById('t-rod');
+  const posVoto=document.getElementById('pos-voto');
+  let buf='', estado='digitando', comSom=true, ac=null;
+
+  function bip(freq, ms){
+    if(!comSom) return;
+    try{
+      ac = ac || new (window.AudioContext||window.webkitAudioContext)();
+      if(ac.state==='suspended') ac.resume();
+      const os=ac.createOscillator(), g=ac.createGain();
+      os.type='square'; os.frequency.value=freq;
+      g.gain.setValueAtTime(.055, ac.currentTime);
+      g.gain.exponentialRampToValueAtTime(.0001, ac.currentTime + ms/1000);
+      os.connect(g); g.connect(ac.destination);
+      os.start(); os.stop(ac.currentTime + ms/1000);
+    }catch(e){}
+  }
+  function pinta(){
+    digitos.forEach((d,i)=>{ d.textContent = buf[i]||''; d.classList.toggle('cheio', !!buf[i]); });
+    const cheio = buf.length===4;
+    document.getElementById('t-vazio').classList.toggle('some', cheio);
+    if(cheio && buf===NUMERO){
+      ficha.classList.add('mostra');
+      document.getElementById('f-nome').textContent=NOME;
+      document.getElementById('f-part').textContent=PARTIDO;
+    }else{
+      ficha.classList.remove('mostra');
+    }
+    if(cheio && buf!==NUMERO){
+      rod.innerHTML='<b>Número não encontrado.</b> Confirmando assim, o voto é NULO.<br>Aperte a tecla LARANJA para corrigir.';
+    }else{
+      rod.innerHTML='Aperte a tecla <b>VERDE</b> para confirmar o voto.<br>Aperte a tecla <b>LARANJA</b> para corrigir.';
+    }
+  }
+  function reinicia(){
+    estado='digitando'; buf='';
+    tela.querySelectorAll('.t-fim,.t-nulo').forEach(e=>e.remove());
+    tela.querySelectorAll('.t-topo,.t-cargo,.t-num,.t-corpo,.t-rodape').forEach(e=>e.style.display='');
+    posVoto.classList.remove('mostra');
+    pinta();
+  }
+  function digita(d){
+    if(estado!=='digitando') reinicia();
+    if(buf.length>=4){ urna.classList.add('treme'); setTimeout(()=>urna.classList.remove('treme'),320); return; }
+    buf += d; bip(1046, 55); pinta();
+  }
+  function telaFinal(html){
+    tela.querySelectorAll('.t-topo,.t-cargo,.t-num,.t-corpo,.t-rodape').forEach(e=>e.style.display='none');
+    const div=document.createElement('div'); div.className='t-fim'; div.innerHTML=html; tela.appendChild(div);
+  }
+  function confirma(){
+    if(estado!=='digitando'){ reinicia(); return; }
+    if(buf.length<4){ urna.classList.add('treme'); setTimeout(()=>urna.classList.remove('treme'),320); bip(320,140); return; }
+    estado='fim'; bip(880, 620);
+    if(buf===NUMERO){
+      telaFinal('<strong>FIM</strong><span>Voto confirmado em Pablo Figueiredo, 1840</span>');
+      posVoto.classList.add('mostra');
+    }else{
+      telaFinal('<strong>NULO</strong><span>Esse número não existe. Aperte CORRIGE e tenta 1840</span>');
+    }
+  }
+  document.getElementById('nums').addEventListener('click', e=>{
+    const b=e.target.closest('button'); if(b) digita(b.dataset.d);
+  });
+  document.getElementById('k-corrige').addEventListener('click', ()=>{ bip(660,70); reinicia(); });
+  document.getElementById('k-confirma').addEventListener('click', confirma);
+  document.getElementById('k-branco').addEventListener('click', ()=>{
+    bip(660,70); estado='fim';
+    telaFinal('<strong>BRANCO</strong><span>Voto em branco não vai pra ninguém. Aperte CORRIGE e digita 1840</span>');
+  });
+  document.getElementById('som').addEventListener('click', e=>{
+    comSom=!comSom;
+    document.getElementById('som-txt').textContent = comSom ? 'som ligado' : 'som desligado';
+    document.getElementById('som').setAttribute('aria-pressed', comSom);
+    document.getElementById('onda').style.opacity = comSom ? 1 : .25;
+    if(comSom) bip(1046,55);
+  });
+  // teclado físico só quando a urna está na tela
+  let visivel=false;
+  new IntersectionObserver(es=>{ visivel=es[0].isIntersecting; },{threshold:.4}).observe(urna);
+  addEventListener('keydown', e=>{
+    if(!visivel || e.target.tagName==='TEXTAREA' || e.target.tagName==='INPUT') return;
+    if(/^[0-9]$/.test(e.key)){ digita(e.key); e.preventDefault(); }
+    else if(e.key==='Enter'){ confirma(); e.preventDefault(); }
+    else if(e.key==='Backspace'){ reinicia(); e.preventDefault(); }
+  });
+  document.getElementById('compartilhar').href =
+    'https://wa.me/?text='+encodeURIComponent('Meu voto pra deputado federal é 1840, Pablo Figueiredo. Dá uma olhada nas propostas '+location.href);
+  pinta();
+})();
+
+/* ============================================================
+   PAUTA → WHATSAPP
+   ============================================================ */
+(function(){
+  const ta=document.getElementById('pauta');
+  document.querySelectorAll('.tags button').forEach(b=>{
+    b.addEventListener('click', ()=>{
+      ta.value = (ta.value ? ta.value.replace(/\s*$/,'') + '. ' : '') + b.dataset.t + ' ';
+      ta.focus();
+    });
+  });
+  document.getElementById('enviar-pauta').addEventListener('click', ()=>{
+    const t = ta.value.trim();
+    if(!t){ ta.focus(); ta.placeholder='escreve sua pauta aqui antes de mandar'; return; }
+    window.open('https://wa.me/'+ZAP+'?text='+encodeURIComponent('Minha pauta pro Pablo 1840. '+t), '_blank', 'noopener');
+  });
+})();
+</script>
+</body>
+</html>
